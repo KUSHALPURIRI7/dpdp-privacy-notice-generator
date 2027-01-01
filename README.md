@@ -1,5 +1,7 @@
 # DPDP Privacy Notice Generator & Checklist
 
+> CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. https://citetrust-app.cloud.run
+
 **Live tool: https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/**
 
 A free, open-source generator that turns a short description of what personal data you collect and why into a **draft consent notice** for India's Digital Personal Data Protection Act, 2023, plus a **checklist** of what is still missing. Everything runs in the browser.
